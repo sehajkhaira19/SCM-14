@@ -1,0 +1,3 @@
+[submodule "Hello-word"]
+	path = Hello-word
+	url = https://github.com/sehajkhaira19/Hello-word.git
